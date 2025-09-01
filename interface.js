@@ -35,3 +35,10 @@ progress.onchange=function(){
     playpauseicon.setAttribute("src","media/play.png");
 
 }
+const downloadsong=(path,filename)=>{
+
+const dlbtn=document.getElementById("download");
+song.play();
+song.load();
+
+}
